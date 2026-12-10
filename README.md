@@ -28,8 +28,7 @@ macOS 12 and lower:
 - Put the folder on the root of your USB
 
 ## Creating the Opencore USB
-- Download MountEFI and mount the EFI partition of your USB
-- Grab an EFI from the release section of this repo based on the version of macOS you want to boot, then drag it to the mounted EFI partition
+- Use the EFI setup utility in this GitHub page, launch app.py, and follow the steps
 - Download OCAT and launch it
 - Drag the config.plist file found in the USB/EFI/OC directory into the OCAT pane
 - Go to Pl, and next to the Model Identifier dropdown menu, click Generate. This will generate a SMBIOS so your laptop doesn't conflict with other ones
